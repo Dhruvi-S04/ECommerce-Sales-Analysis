@@ -1,8 +1,5 @@
 
--- ==================================================
--- E-COMMERCE SALES & CUSTOMER BEHAVIOUR ANALYSIS
--- SQL PROJECT
--- ==================================================
+
 
 
 -- 1. TOTAL REVENUE
